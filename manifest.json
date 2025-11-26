@@ -1,0 +1,8 @@
+{
+  "name": "Flexible Timer Card",
+  "render_readme": true,
+  "filename": "flexible-timer-card.js",
+  "domains": ["input_number", "input_datetime", "automation", "script", "input_select", "input_text"],
+  "homeassistant": "2023.8.0",
+  "iot_class": "Local Push"
+}
